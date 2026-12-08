@@ -294,6 +294,20 @@
   .pre li div{font-size:14px;line-height:1.8;letter-spacing:.03em}
   .pre li div small{display:block;font-size:12.5px}
   .note-s{margin-top:22px;font-size:12px;line-height:1.9;letter-spacing:.03em}
+  .pre-box{position:relative;margin-top:8px;padding:44px 18px 26px;border-radius:22px;
+    background:linear-gradient(160deg,#DDF2FD 0%,#EEF8FE 60%,#F6FBFE 100%);
+    box-shadow:0 18px 36px -26px rgba(39,150,210,.55)}
+  .pre-box p{font-size:14px;line-height:2;letter-spacing:.03em}
+  .pre-tag{position:absolute;left:22px;top:-15px;background:var(--pink);color:#fff;
+    font-size:13px;letter-spacing:.14em;padding:6px 18px;border-radius:999px;box-shadow:0 6px 14px -8px rgba(232,88,155,.8)}
+  .pre-box .pre{margin-top:28px;background:#fff;border-radius:14px;padding:10px 14px 10px 6px}
+  .pre-box .pre::before{left:66px}
+  .pre-box .pre li{grid-template-columns:60px 1fr;gap:20px}
+  .pre-box .pre li div{font-size:13.5px;letter-spacing:.02em}
+  .pre-box .pre .d{font-size:16px}
+  .pre-box .pre li::after{left:62px;background:#fff}
+  .pre-box .pre li.on::after{background:var(--pink)}
+  .pre-box .note-s{margin-top:18px}
 </style>
 </head>
 <body>
@@ -472,15 +486,18 @@
     <!-- ===== 08 BEFORE START ===== -->
     <section>
       <div class="head rise" id="before"><span class="no">08</span><h2>Before start<small>スタートまでの先行期間</small></h2></div>
-      <p class="rise">お申し込みいただいた方から、<br>1月にbandのグループへご招待します。</p>
-      <p class="rise" style="margin-top:18px">2/4の本スタートを待たずに、<br>少し早めに場に入って、<br>準備を始めていきましょう。</p>
-      <ol class="pre rise">
+      <div class="pre-box rise">
+      <span class="pre-tag">1月から、先行スタート</span>
+      <p>お申し込みいただいた方から、<br>1月にbandのグループへ<br>ご招待します。</p>
+      <p style="margin-top:16px">2/4の本スタートを待たずに、<br>少し早めに場に入って、<br>準備を始めていきましょう。</p>
+      <ol class="pre">
         <li><span class="d">1月〜</span><div>bandグループに先行参加</div></li>
-        <li><span class="d">1/14<small>木</small></span><div>先行者特別グループコンサル①<small>12:00〜</small></div></li>
-        <li><span class="d">1/29<small>金</small></span><div>先行者特別グループコンサル②<small>20:00〜</small></div></li>
+        <li><span class="d">1/14<small>木</small></span><div>先行者特別グルコン①<small>12:00〜</small></div></li>
+        <li><span class="d">1/29<small>金</small></span><div>先行者特別グルコン②<small>20:00〜</small></div></li>
         <li class="on"><span class="d">2/4<small>水</small></span><div>立春、本スタート<small>質問対応もこの日から</small></div></li>
       </ol>
-      <p class="note-s rise">※お申し込みのタイミングによっては、<br>先行グルコンに間に合わない場合があります</p>
+      <p class="note-s">※お申し込みのタイミングによっては、<br>先行グルコンに間に合わない<br>場合があります</p>
+      </div>
     </section>
 
     <!-- ===== 09 FOR YOU ===== -->
