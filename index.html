@@ -283,6 +283,17 @@
   .card .for{margin:14px 0 10px}
   .fine-inline{font-size:11.5px}
   .card .gift-list li{font-size:14.5px;letter-spacing:.03em}
+  /* ===== Before start ===== */
+  .pre{list-style:none;position:relative;margin-top:36px}
+  .pre::before{content:"";position:absolute;left:70px;top:16px;bottom:16px;width:1px;background:var(--line)}
+  .pre li{display:grid;grid-template-columns:70px 1fr;gap:26px;padding:12px 0;position:relative;align-items:baseline}
+  .pre li::after{content:"";position:absolute;left:66px;top:24px;width:9px;height:9px;border-radius:50%;background:var(--paper);border:1px solid var(--sky)}
+  .pre li.on::after{background:var(--pink);border-color:var(--pink)}
+  .pre .d{font-size:17px;letter-spacing:.04em;white-space:nowrap}
+  .pre .d small{font-size:11px;margin-left:3px}
+  .pre li div{font-size:14px;line-height:1.8;letter-spacing:.03em}
+  .pre li div small{display:block;font-size:12.5px}
+  .note-s{margin-top:22px;font-size:12px;line-height:1.9;letter-spacing:.03em}
 </style>
 </head>
 <body>
@@ -458,9 +469,23 @@
       </div>
     </section>
 
-    <!-- ===== 08 FOR YOU ===== -->
+    <!-- ===== 08 BEFORE START ===== -->
+    <section>
+      <div class="head rise" id="before"><span class="no">08</span><h2>Before start<small>スタートまでの先行期間</small></h2></div>
+      <p class="rise">お申し込みいただいた方から、<br>1月にbandのグループへご招待します。</p>
+      <p class="rise" style="margin-top:18px">2/4の本スタートを待たずに、<br>少し早めに場に入って、<br>準備を始めていきましょう。</p>
+      <ol class="pre rise">
+        <li><span class="d">1月〜</span><div>bandグループに先行参加</div></li>
+        <li><span class="d">1/14<small>木</small></span><div>先行者特別グループコンサル①<small>12:00〜</small></div></li>
+        <li><span class="d">1/29<small>金</small></span><div>先行者特別グループコンサル②<small>20:00〜</small></div></li>
+        <li class="on"><span class="d">2/4<small>水</small></span><div>立春、本スタート<small>質問対応もこの日から</small></div></li>
+      </ol>
+      <p class="note-s rise">※お申し込みのタイミングによっては、<br>先行グルコンに間に合わない場合があります</p>
+    </section>
+
+    <!-- ===== 09 FOR YOU ===== -->
     <section class="foryou">
-      <div class="head rise"><span class="no">08</span><h2>For you<small>こんな方に</small></h2></div>
+      <div class="head rise"><span class="no">09</span><h2>For you<small>こんな方に</small></h2></div>
       <p class="intro rise">Culturerizは<br>アーティストだけの場所ではありません。<br>自分の感性、言葉、世界観、サービス、商品<br>それらを仕事にしていきたい人の<br>4ヶ月グループプログラムです。</p>
       <ul class="wishes rise">
         <li>自分にとって気持ち悪い表現の発信をしたくない</li>
