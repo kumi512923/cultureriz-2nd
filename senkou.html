@@ -202,7 +202,9 @@
   .btn .b-ja{display:block;font-family:var(--serif-ja);font-weight:700;font-size:13px;letter-spacing:.3em;margin-top:6px}
   .btn .arrow{flex:none;position:relative;width:64px;height:1px;background:var(--sky);transition:width .4s ease}
   .btn .arrow::after{content:"";position:absolute;right:0;top:-4px;width:9px;height:9px;border-top:1px solid var(--sky);border-right:1px solid var(--sky);transform:rotate(45deg)}
-  .btn .b-main{font-family:var(--serif-ja);font-weight:700;font-size:18px;letter-spacing:.24em}
+  .btn .b-main{font-family:var(--serif-ja);font-weight:700;font-size:18px;letter-spacing:.12em;white-space:nowrap;line-height:1.7}
+  .btn:hover{padding-left:14px}
+  .btn:hover .arrow{width:84px}
   .btn-wrap{margin-top:44px}
   .sub-link{display:inline-block;margin-top:28px;font-size:13px;border-bottom:1px solid var(--sky);padding-bottom:2px}
 
@@ -259,6 +261,8 @@
   .js .arch-fx img{opacity:0;transform:scale(1.08);filter:blur(10px);transition:opacity 2.2s ease,transform 2.8s cubic-bezier(.2,.7,.2,1),filter 2.2s ease}
   .js .arch-fx.in img{opacity:1;transform:scale(1);filter:blur(0)}
   /* 申し込みボタン：最初に1回だけ、触ったときの動きを見せる */
+  .btn.demo{animation:btnNudge 1.6s ease-in-out .7s 1}
+  .btn.demo .arrow{animation:arrowNudge 1.6s ease-in-out .7s 1}
   @keyframes btnNudge{0%,100%{padding-left:6px}45%,60%{padding-left:14px}}
   @keyframes arrowNudge{0%,100%{width:64px}45%,60%{width:84px}}
   /* ===== Special（成金四柱推命の特別価格） ===== */
@@ -429,7 +433,7 @@
   <div class="closing" id="apply">
     <span class="en rise">See you<br>in Cultureriz.</span>
     <div class="btn-wrap rise">
-      <a class="btn" href="https://line.me/ti/g2/l8pkT_91fgN-d-FUsxOUJPEFSYO1BAlnjtjB5Q?utm_source=invitation&amp;utm_medium=link_copy&amp;utm_campaign=default" target="_blank" rel="noopener"><span class="b-main">オープンチャットに参加する</span><span class="arrow"></span></a>
+      <a class="btn" href="https://line.me/ti/g2/l8pkT_91fgN-d-FUsxOUJPEFSYO1BAlnjtjB5Q?utm_source=invitation&amp;utm_medium=link_copy&amp;utm_campaign=default" target="_blank" rel="noopener"><span class="b-main">オープンチャットに<br>参加する</span><span class="arrow"></span></a>
     </div>
   </div>
 
@@ -453,6 +457,14 @@
       els.forEach(function(e){io.observe(e)});
     }else{ els.forEach(function(e){e.classList.add('in')}); }
 
+    // 申し込みボタン：画面に入ったら最初の1回だけ動かす
+    var btn=document.querySelector('.closing .btn');
+    if(btn&&'IntersectionObserver' in window){
+      var bo=new IntersectionObserver(function(es){
+        es.forEach(function(e){ if(e.isIntersecting){ btn.classList.add('demo'); bo.disconnect(); } });
+      },{threshold:.6});
+      bo.observe(btn);
+    }
 
     // メニュー：スクロールで下線、今いる場所を色づけ
     var nav=document.getElementById('nav'),links=nav.querySelectorAll('a');
