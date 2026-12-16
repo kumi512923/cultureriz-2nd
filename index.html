@@ -340,6 +340,14 @@
   .lp-q li{font-size:14px;line-height:1.9;padding-left:18px;position:relative;letter-spacing:.02em}
   .lp-q li + li{margin-top:12px}
   .lp-q li::before{content:"";position:absolute;left:2px;top:.8em;width:7px;height:7px;border-radius:50%;background:var(--pink)}
+  /* ===== What's new内の作例 ===== */
+  .examples{margin-top:32px;padding-top:28px;border-top:1px dashed var(--line)}
+  .ex-label{font-size:12px;letter-spacing:.2em;margin-bottom:10px;display:flex;align-items:baseline;gap:10px}
+  .ex-label span{font-family:var(--serif-en);font-style:italic;font-weight:600;font-size:22px;letter-spacing:.02em}
+  .examples .works{margin-top:20px}
+  .examples .works a{padding:14px 0}
+  .examples .w-name{font-size:13px}
+  .examples .ex-foot{margin-top:18px;font-size:13px}
 </style>
 </head>
 <body>
@@ -447,28 +455,26 @@
             <li>世界観は、<br>どうやってつくっていくのか。</li>
           </ul>
           <p>「なんとなくセンス」で<br>くくられていたことを、<br>きちんと言語化して、<br>わかりやすくお伝えします。</p>
+          <div class="examples">
+            <p class="ex-label"><span>Works</span>作例</p>
+            <p>これまでCanvaとAIの両方で、<br>こんなページを作ってきました。<br>作例として、のぞいてみてください。</p>
+        <ul class="works">
+          <li><a href="https://sakuraikumi222.my.canva.site/cultureriz" target="_blank" rel="noopener"><span class="w-name">Cultureriz 1期 サイト</span><span class="w-tag canva">Canva</span></a></li>
+          <li><a href="https://sakuraikumi222.my.canva.site/cultureriz-lp-lp" target="_blank" rel="noopener"><span class="w-name">世界観の解剖室 LP</span><span class="w-tag canva">Canva</span></a></li>
+          <li><a href="https://sakuraikumi222.my.canva.site/onigassyuku3" target="_blank" rel="noopener"><span class="w-name">成金四柱推命 鬼合宿 LP</span><span class="w-tag canva">Canva</span></a></li>
+          <li><a href="https://kumi512923.github.io/narikin-zenkoukai/" target="_blank" rel="noopener"><span class="w-name">成金四柱推命 全公開セミナー LP</span><span class="w-tag ai">AI</span></a></li>
+          <li><a href="https://kumi512923.github.io/suehirogari/" target="_blank" rel="noopener"><span class="w-name">末広がりセッション LP</span><span class="w-tag ai">AI</span></a></li>
+          <li><a href="#top"><span class="w-name">このページ</span><span class="w-tag ai">AI</span></a></li>
+        </ul>
+            <p class="ex-foot">2期では、どちらの作り方もお伝えします。</p>
+          </div>
         </article>
       </div>
     </section>
 
-    <!-- ===== 05 WORKS ===== -->
+    <!-- ===== 05 PRICE ===== -->
     <section>
-      <div class="head rise" id="works"><span class="no">05</span><h2>Works<small>さとくみが作ったページ</small></h2></div>
-      <p class="rise works-lead">CanvaでもAIでも、<br>世界観はちゃんと出せる。</p>
-      <ul class="works rise">
-        <li><a href="https://sakuraikumi222.my.canva.site/cultureriz" target="_blank" rel="noopener"><span class="w-name">Cultureriz 1期 サイト</span><span class="w-tag canva">Canva</span></a></li>
-        <li><a href="https://sakuraikumi222.my.canva.site/cultureriz-lp-lp" target="_blank" rel="noopener"><span class="w-name">世界観の解剖室 LP</span><span class="w-tag canva">Canva</span></a></li>
-        <li><a href="https://sakuraikumi222.my.canva.site/onigassyuku3" target="_blank" rel="noopener"><span class="w-name">成金四柱推命 鬼合宿 LP</span><span class="w-tag canva">Canva</span></a></li>
-        <li><a href="https://kumi512923.github.io/narikin-zenkoukai/" target="_blank" rel="noopener"><span class="w-name">成金四柱推命 全公開セミナー LP</span><span class="w-tag ai">AI</span></a></li>
-        <li><a href="https://kumi512923.github.io/suehirogari/" target="_blank" rel="noopener"><span class="w-name">末広がりセッション LP</span><span class="w-tag ai">AI</span></a></li>
-        <li><a href="#top"><span class="w-name">このページ</span><span class="w-tag ai">AI</span></a></li>
-      </ul>
-      <p class="rise works-foot">2期では、どちらの作り方もお伝えします。</p>
-    </section>
-
-    <!-- ===== 06 PRICE ===== -->
-    <section>
-      <div class="head rise" id="price"><span class="no">06</span><h2>Price<small>価格</small></h2></div>
+      <div class="head rise" id="price"><span class="no">05</span><h2>Price<small>価格</small></h2></div>
 
       <div class="price std rise">
         <div class="row">
@@ -506,7 +512,7 @@
 
     <!-- ===== 06 SPECIAL ===== -->
     <section>
-      <div class="head rise" id="special"><span class="no">07</span><h2>Special<small>受講生だけの特別価格</small></h2></div>
+      <div class="head rise" id="special"><span class="no">06</span><h2>Special<small>受講生だけの特別価格</small></h2></div>
       <div class="special rise">
         <p class="sp-lead">Culturerizの受講料にプラスして<br>33,000円で<br>成金四柱推命鑑定士に。</p>
         <p class="sp-name">成金四柱推命 鬼合宿</p>
@@ -525,7 +531,7 @@
 
     <!-- ===== 07 GIFT ===== -->
     <section>
-      <div class="head rise" id="gift"><span class="no">08</span><h2>Gift<small>お申し込み特典</small></h2></div>
+      <div class="head rise" id="gift"><span class="no">07</span><h2>Gift<small>お申し込み特典</small></h2></div>
       <div class="card rise">
         <div class="seal">gift</div>
         <span class="en ttl">for you</span>
@@ -552,7 +558,7 @@
 
     <!-- ===== 08 BEFORE START ===== -->
     <section>
-      <div class="head rise" id="before"><span class="no">09</span><h2>Before start<small>スタートまでの先行期間</small></h2></div>
+      <div class="head rise" id="before"><span class="no">08</span><h2>Before start<small>スタートまでの先行期間</small></h2></div>
       <div class="pre-box rise">
       <span class="pre-tag">1月から、先行スタート</span>
       <p>お申し込みいただいた方から、<br>1月にbandのグループへ<br>ご招待します。</p>
@@ -569,7 +575,7 @@
 
     <!-- ===== 09 FOR YOU ===== -->
     <section class="foryou">
-      <div class="head rise"><span class="no">10</span><h2>For you<small>こんな方に</small></h2></div>
+      <div class="head rise"><span class="no">09</span><h2>For you<small>こんな方に</small></h2></div>
       <p class="intro rise">Culturerizは<br>アーティストだけの場所ではありません。<br>自分の感性、言葉、世界観、サービス、商品<br>それらを仕事にしていきたい人の<br>4ヶ月グループプログラムです。</p>
       <ul class="wishes rise">
         <li>自分にとって気持ち悪い表現の発信をしたくない</li>
