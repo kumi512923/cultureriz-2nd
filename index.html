@@ -330,16 +330,16 @@
   .w-tag.canva{background:#fff}
   .works a::after{content:"→";font-family:var(--serif-en);font-style:italic;font-size:16px;flex:none}
   .works-foot{margin-top:22px;font-size:13px;letter-spacing:.04em}
-  /* ===== LP制作講義を目立たせる ===== */
-  .new article.lp-card{position:relative;background:#fff;border-radius:16px;padding:38px 16px 22px;margin:40px -14px 0;border-top:none;
-    box-shadow:0 0 0 1.5px var(--sky), 0 16px 30px -20px rgba(39,150,210,.6)}
-  .lp-tag{position:absolute;left:18px;top:-13px;background:var(--sky);color:#fff;font-size:12px;letter-spacing:.14em;padding:5px 16px;border-radius:999px}
-  .lp-card h3{font-size:16px;line-height:1.7}
-  .lp-card p{font-size:13.5px;letter-spacing:.02em}
-  .lp-q{list-style:none;margin:16px 0 4px;padding:14px 12px;border-radius:12px;background:#E3F5FE}
-  .lp-q li{font-size:13.5px;line-height:1.8;padding-left:16px;position:relative;letter-spacing:.02em}
-  .lp-q li + li{margin-top:8px}
-  .lp-q li::before{content:"";position:absolute;left:2px;top:.75em;width:7px;height:7px;border-radius:50%;background:var(--pink)}
+  /* ===== What's new：白い枠で目立たせる ===== */
+  .new{background:#fff !important;border-radius:20px !important;margin:0 -6px !important;padding:56px 22px 44px !important;
+    box-shadow:0 0 0 1.5px var(--sky), 0 18px 34px -22px rgba(39,150,210,.6)}
+  .new article + article{margin-top:40px !important;padding-top:40px !important}
+  .new h3{font-size:16px;line-height:1.7;margin-bottom:12px}
+  .new p{font-size:14px;letter-spacing:.03em;line-height:2}
+  .lp-q{list-style:none;margin:22px 0;padding:0}
+  .lp-q li{font-size:14px;line-height:1.9;padding-left:18px;position:relative;letter-spacing:.02em}
+  .lp-q li + li{margin-top:12px}
+  .lp-q li::before{content:"";position:absolute;left:2px;top:.8em;width:7px;height:7px;border-radius:50%;background:var(--pink)}
 </style>
 </head>
 <body>
@@ -435,11 +435,10 @@
         <div class="stamp">new</div>
         <article>
           <h3>質問に、個別でお答えします</h3>
-          <p>bandに投げてもらった質問に、72時間以内に個別回答。</p>
-          <small>（1期はグルコンか、月に1回のQA配信のみでした）</small>
+          <p>bandに投げてもらった質問に、<br>72時間以内に個別回答。</p>
+          <small>（1期はグルコンか、<br>月に1回のQA配信のみでした）</small>
         </article>
         <article class="lp-card">
-          <span class="lp-tag">2期から新しく</span>
           <h3>LP制作・デザインの<br>サポート講義</h3>
           <p>「世界観の解剖室」で培ったものを持ってきました。AIやCanvaを使って、センスのいいLPやバナーを自分で作れるように。</p>
           <ul class="lp-q">
@@ -447,7 +446,7 @@
             <li>色は、<br>どう組み立てていけばいいのか。</li>
             <li>世界観は、<br>どうやってつくっていくのか。</li>
           </ul>
-          <p style="margin-top:14px">「なんとなくセンス」でくくられていたことを、きちんと言語化して、わかりやすくお伝えします。</p>
+          <p>「なんとなくセンス」で<br>くくられていたことを、<br>きちんと言語化して、<br>わかりやすくお伝えします。</p>
         </article>
       </div>
     </section>
