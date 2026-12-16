@@ -28,7 +28,7 @@
 </head>
 <body>
 <div class="wrap">
-  <a class="back" href="./">← Cultureriz 2nd term</a>
+  <a class="back" href="index.html#apply">← Cultureriz 2nd term</a>
   <h1>特定商取引法に基づく表記</h1>
   <dl>
     <div><dt>販売事業者</dt><dd>櫻井久美</dd></div>
@@ -42,7 +42,14 @@
     <div><dt>役務の提供時期</dt><dd>2027年2月4日開講<br>（1月より先行期間あり）</dd></div>
     <div><dt>キャンセル・返金</dt><dd>お申し込み後のキャンセル、返金はお受けしておりません</dd></div>
   </dl>
-  <p class="foot"><a class="back" href="./">← ページに戻る</a></p>
+  <p class="foot"><a class="back" href="index.html#apply">← ページに戻る</a></p>
 </div>
+<script>
+(function(){
+  var from=new URLSearchParams(location.search).get('from');
+  var to=(from==='senkou')?'senkou.html#apply':'index.html#apply';
+  document.querySelectorAll('a.back').forEach(function(a){a.href=to;});
+})();
+</script>
 </body>
 </html>
