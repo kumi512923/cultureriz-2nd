@@ -318,6 +318,18 @@
   /* ===== 特商法・個人情報リンク ===== */
   .legal{max-width:520px;margin:0 auto 40px;padding:0 32px;display:flex;flex-direction:column;align-items:center;gap:10px;font-size:12px;letter-spacing:.06em}
   .legal a{color:var(--sky);text-decoration:underline;text-underline-offset:4px}
+  /* ===== Works ===== */
+  .works-lead{font-size:16px;line-height:2;letter-spacing:.06em}
+  .works{list-style:none;margin-top:28px;border-top:1px solid var(--line)}
+  .works li{border-bottom:1px solid var(--line)}
+  .works a{display:flex;align-items:center;gap:12px;padding:16px 2px;color:var(--sky);text-decoration:none;transition:padding .3s ease}
+  .works a:hover{padding-left:8px}
+  .w-name{flex:1;font-size:14px;letter-spacing:.03em;line-height:1.6}
+  .w-tag{flex:none;font-size:11px;letter-spacing:.08em;padding:3px 12px;border-radius:999px;border:1px solid var(--sky)}
+  .w-tag.ai{background:var(--sky);color:#fff}
+  .w-tag.canva{background:#fff}
+  .works a::after{content:"→";font-family:var(--serif-en);font-style:italic;font-size:16px;flex:none}
+  .works-foot{margin-top:22px;font-size:13px;letter-spacing:.04em}
 </style>
 </head>
 <body>
@@ -423,9 +435,24 @@
       </div>
     </section>
 
-    <!-- ===== 05 PRICE ===== -->
+    <!-- ===== 05 WORKS ===== -->
     <section>
-      <div class="head rise" id="price"><span class="no">05</span><h2>Price<small>価格</small></h2></div>
+      <div class="head rise" id="works"><span class="no">05</span><h2>Works<small>さとくみが作ったページ</small></h2></div>
+      <p class="rise works-lead">CanvaでもAIでも、<br>世界観はちゃんと出せる。</p>
+      <ul class="works rise">
+        <li><a href="https://sakuraikumi222.my.canva.site/cultureriz" target="_blank" rel="noopener"><span class="w-name">Cultureriz 1期 サイト</span><span class="w-tag canva">Canva</span></a></li>
+        <li><a href="https://sakuraikumi222.my.canva.site/cultureriz-lp-lp" target="_blank" rel="noopener"><span class="w-name">世界観の解剖室 LP</span><span class="w-tag canva">Canva</span></a></li>
+        <li><a href="https://sakuraikumi222.my.canva.site/onigassyuku3" target="_blank" rel="noopener"><span class="w-name">成金四柱推命 鬼合宿 LP</span><span class="w-tag canva">Canva</span></a></li>
+        <li><a href="https://kumi512923.github.io/narikin-zenkoukai/" target="_blank" rel="noopener"><span class="w-name">成金四柱推命 全公開セミナー LP</span><span class="w-tag ai">AI</span></a></li>
+        <li><a href="https://kumi512923.github.io/suehirogari/" target="_blank" rel="noopener"><span class="w-name">末広がりセッション LP</span><span class="w-tag ai">AI</span></a></li>
+        <li><a href="#top"><span class="w-name">このページ</span><span class="w-tag ai">AI</span></a></li>
+      </ul>
+      <p class="rise works-foot">2期では、どちらの作り方もお伝えします。</p>
+    </section>
+
+    <!-- ===== 06 PRICE ===== -->
+    <section>
+      <div class="head rise" id="price"><span class="no">06</span><h2>Price<small>価格</small></h2></div>
 
       <div class="price std rise">
         <div class="row">
@@ -463,7 +490,7 @@
 
     <!-- ===== 06 SPECIAL ===== -->
     <section>
-      <div class="head rise" id="special"><span class="no">06</span><h2>Special<small>受講生だけの特別価格</small></h2></div>
+      <div class="head rise" id="special"><span class="no">07</span><h2>Special<small>受講生だけの特別価格</small></h2></div>
       <div class="special rise">
         <p class="sp-lead">Culturerizの受講料にプラスして<br>33,000円で<br>成金四柱推命鑑定士に。</p>
         <p class="sp-name">成金四柱推命 鬼合宿</p>
@@ -482,7 +509,7 @@
 
     <!-- ===== 07 GIFT ===== -->
     <section>
-      <div class="head rise" id="gift"><span class="no">07</span><h2>Gift<small>お申し込み特典</small></h2></div>
+      <div class="head rise" id="gift"><span class="no">08</span><h2>Gift<small>お申し込み特典</small></h2></div>
       <div class="card rise">
         <div class="seal">gift</div>
         <span class="en ttl">for you</span>
@@ -509,7 +536,7 @@
 
     <!-- ===== 08 BEFORE START ===== -->
     <section>
-      <div class="head rise" id="before"><span class="no">08</span><h2>Before start<small>スタートまでの先行期間</small></h2></div>
+      <div class="head rise" id="before"><span class="no">09</span><h2>Before start<small>スタートまでの先行期間</small></h2></div>
       <div class="pre-box rise">
       <span class="pre-tag">1月から、先行スタート</span>
       <p>お申し込みいただいた方から、<br>1月にbandのグループへ<br>ご招待します。</p>
@@ -526,7 +553,7 @@
 
     <!-- ===== 09 FOR YOU ===== -->
     <section class="foryou">
-      <div class="head rise"><span class="no">09</span><h2>For you<small>こんな方に</small></h2></div>
+      <div class="head rise"><span class="no">10</span><h2>For you<small>こんな方に</small></h2></div>
       <p class="intro rise">Culturerizは<br>アーティストだけの場所ではありません。<br>自分の感性、言葉、世界観、サービス、商品<br>それらを仕事にしていきたい人の<br>4ヶ月グループプログラムです。</p>
       <ul class="wishes rise">
         <li>自分にとって気持ち悪い表現の発信をしたくない</li>
