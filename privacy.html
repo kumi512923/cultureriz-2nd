@@ -44,7 +44,7 @@
 <script>
 (function(){
   var from=new URLSearchParams(location.search).get('from');
-  var to=(from==='senkou')?'senkou.html#apply':'index.html#apply';
+  var to=(from==='senkou')?'senkou.html#apply':(from==='lp')?'lp.html#apply':'index.html#apply';
   document.querySelectorAll('a.back').forEach(function(a){a.href=to;});
 })();
 </script>
