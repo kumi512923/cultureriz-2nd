@@ -353,6 +353,14 @@
   .oc-main{font-size:16px;line-height:2;letter-spacing:.04em}
   .oc-sub{margin-top:14px;font-size:13px;line-height:1.9}
   .oc-btn{display:inline-block;margin-top:26px;background:var(--pink);color:#fff !important;text-decoration:none;font-size:14px;letter-spacing:.14em;padding:14px 28px;border-radius:999px;box-shadow:0 8px 18px -10px rgba(232,88,155,.8)}
+
+  /* ===== 日程 ===== */
+  .days{list-style:none;margin:2px 0 4px;padding:0}
+  .days li{display:flex;align-items:baseline;gap:8px;padding:6px 0;border-bottom:1px dashed var(--line)}
+  .days li:last-child{border-bottom:none}
+  .days b{font-weight:700;font-size:12.5px;width:2.4em;flex:none;letter-spacing:.04em}
+  .days span{font-family:var(--serif-en);font-size:17px;flex:1;white-space:nowrap;letter-spacing:.02em}
+  .days span small{display:inline !important;font-family:var(--sans);font-size:11px !important;margin-left:3px;margin-top:0 !important}
 </style>
 </head>
 <body>
@@ -409,8 +417,14 @@
       <div class="head rise"><span class="no">02</span><h2>Outline<small>開催概要</small></h2></div>
       <dl class="spec rise">
         <div><dt>開講</dt><dd><span class="num">2027.2.4</span><small>立春スタート</small></dd></div>
-        <div><dt>期間</dt><dd><span class="num">4</span> ヶ月</dd></div>
-        <div><dt>時間</dt><dd>12:00〜 予定<small>毎月3回のうち、月末の回だけは<br>ご希望があれば20:00〜に変更することがあります</small><small>各回の日程は後日お知らせします</small></dd></div>
+        <div><dt>期間</dt><dd><span class="num">4</span> ヶ月<small>全12回（受講期間は2027年6月4日まで）</small></dd></div>
+        <div><dt>時間</dt><dd>平日 12:00〜14:00 予定<small>毎月3回のうち、月末の回だけは<br>ご希望があれば20:00〜に変更することがあります</small></dd></div>
+        <div><dt>日程</dt><dd><ul class="days">
+          <li><b>2月</b><span>4<small>木</small></span><span>16<small>火</small></span><span>25<small>木</small></span></li>
+          <li><b>3月</b><span>8<small>月</small></span><span>17<small>水</small></span><span>26<small>金</small></span></li>
+          <li><b>4月</b><span>6<small>火</small></span><span>15<small>木</small></span><span>23<small>金</small></span></li>
+          <li><b>5月</b><span>6<small>木</small></span><span>14<small>金</small></span><span>25<small>火</small></span></li>
+        </ul><small>土日祝日は避けています。「その曜日は出られない」という方が出ないよう、曜日はあえてばらつかせています。</small></dd></div>
         <div><dt>形式</dt><dd>セミナー／グループコンサル／コミュニティ<br><span class="pink">＋ 期間中に2回、リアルで会える対面の会</span><small>※コミュニティはbandによるグループを使用します</small><small>※対面の会の詳細は後日お知らせします</small><small>※対面の会は別途参加費となります</small></dd></div>
         <div><dt>定員</dt><dd><span class="num">20</span> 名<small>一人ひとりの表現やビジネスを扱っていくため、場の濃度を保てる人数で開催します。定員に達した場合は募集を締め切らせていただきます。</small></dd></div>
       </dl>
