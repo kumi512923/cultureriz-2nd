@@ -389,6 +389,25 @@
   .days b{font-weight:700;font-size:12.5px;width:2.4em;flex:none;letter-spacing:.04em}
   .days span{font-family:inherit;font-size:14px;flex:1;white-space:nowrap;letter-spacing:.04em}
   .days span small{display:inline !important;font-family:var(--sans);font-size:11px !important;margin-left:3px;margin-top:0 !important}
+
+  /* ===== メニュー（右上→ふわっと全体に） ===== */
+  .nav{display:none !important}
+  .hero-top{padding-right:58px}
+  .mbtn{position:fixed;top:12px;right:12px;z-index:60;width:58px;height:58px;border-radius:50%;border:1px solid var(--line);background:rgba(244,247,248,.92);color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+  .mbtn span{display:block;width:20px;height:1.5px;background:var(--ink)}
+  .mbtn b{font-family:var(--serif-en);font-weight:600;font-size:9.5px;letter-spacing:.16em;margin-top:2px}
+  .mpanel{position:fixed;inset:0;z-index:70;background:rgba(201,216,222,.97);opacity:0;visibility:hidden;clip-path:circle(0 at calc(100% - 41px) 41px);transition:clip-path .7s cubic-bezier(.6,0,.2,1),opacity .4s ease,visibility 0s linear .7s;overflow-y:auto}
+  .mpanel.open{opacity:1;visibility:visible;clip-path:circle(150% at calc(100% - 41px) 41px);transition:clip-path .8s cubic-bezier(.6,0,.2,1),opacity .3s ease}
+  .minner{max-width:460px;margin:0 auto;padding:26px 24px 48px}
+  .mhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+  .mhead .en{font-size:28px;color:var(--ink)}
+  .mclose{width:48px;height:48px;border-radius:50%;border:1px solid var(--ink);background:transparent;color:var(--ink);font-size:24px;line-height:1;cursor:pointer}
+  .mgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .mcard{display:flex;flex-direction:column;gap:4px;padding:16px 14px;border:1px solid var(--line);border-radius:14px;background:#F4F7F8;opacity:0;transform:translateY(10px);transition:opacity .4s ease,transform .5s ease}
+  .mpanel.open .mcard{opacity:1;transform:none}
+  .mcard .en{font-size:15px;color:var(--ink)}
+  .mcard .ja{font-size:11.5px;letter-spacing:.06em;color:var(--ink);opacity:.8}
+  .mapply{display:block;margin-top:22px;padding:16px 0;text-align:center;border-radius:40px;background:#B46B79;color:#F4F7F8;font-size:14px;letter-spacing:.24em}
 </style>
 </head>
 <body>
@@ -405,6 +424,15 @@
   </ul>
 </nav>
 
+
+<button class="mbtn" id="mbtn" aria-label="メニュー"><span></span><span></span><b>MENU</b></button>
+<div class="mpanel" id="mpanel" aria-hidden="true">
+  <div class="minner">
+    <div class="mhead"><span class="en">Contents</span><button class="mclose" id="mclose" aria-label="閉じる">×</button></div>
+    <div class="mgrid"><a class="mcard" href="#top"><span class="en">Top</span><span class="ja">ページのいちばん上へ</span></a><a class="mcard" href="#about"><span class="en">01 About</span><span class="ja">Culturerizとは</span></a><a class="mcard" href="#outline"><span class="en">02 Outline</span><span class="ja">開催概要</span></a><a class="mcard" href="#program"><span class="en">03 Program</span><span class="ja">どんな内容？</span></a><a class="mcard" href="#new"><span class="en">04 What's new</span><span class="ja">2期で新しくなること</span></a><a class="mcard" href="#price"><span class="en">05 Price</span><span class="ja">価格</span></a><a class="mcard" href="#special"><span class="en">06 Special</span><span class="ja">受講生だけの特別価格</span></a><a class="mcard" href="#gift"><span class="en">07 Gift</span><span class="ja">お申し込み特典</span></a><a class="mcard" href="#before"><span class="en">08 Before start</span><span class="ja">スタートまでの先行期間</span></a><a class="mcard" href="#foryou"><span class="en">09 For you</span><span class="ja">こんな方に</span></a></div>
+    <a class="mapply" href="#apply">お申し込みはこちら</a>
+  </div>
+</div>
 <div class="wrap">
 
   <!-- ===== HERO ===== -->
@@ -497,7 +525,7 @@
 
     <!-- ===== 04 NEW ===== -->
     <section>
-      <div class="head rise"><span class="no">04</span><h2>What's new<small>2期で新しくなること</small></h2></div>
+      <div class="head rise" id="new"><span class="no">04</span><h2>What's new<small>2期で新しくなること</small></h2></div>
       <div class="new rise">
         <div class="stamp">new</div>
         <article>
@@ -650,7 +678,7 @@
 
     <figure class="fig fl rise"><img src="img/pD.jpg" alt="" loading="lazy" style="object-position:center 40%"></figure>
     <!-- ===== 09 FOR YOU ===== -->
-    <section class="foryou">
+    <section class="foryou" id="foryou">
       <div class="head rise"><span class="no">09</span><h2>For you<small>こんな方に</small></h2></div>
       <p class="intro rise">Culturerizは<br>アーティストだけの場所ではありません。<br>自分の感性、言葉、世界観、サービス、商品<br>それらを仕事にしていきたい人の<br>4ヶ月グループプログラムです。</p>
       <ul class="wishes rise">
@@ -730,6 +758,14 @@
 <script>
 (function(){var c=document.querySelectorAll('.cutout');if(!('IntersectionObserver' in window)){c.forEach(function(e){e.classList.add('in')});return;}
 var o=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('in',e.isIntersecting)})},{threshold:.25});c.forEach(function(e){o.observe(e)});})();
+</script>
+<script>
+(function(){var b=document.getElementById('mbtn'),p=document.getElementById('mpanel'),c=document.getElementById('mclose');
+var cards=p.querySelectorAll('.mcard');cards.forEach(function(e,i){e.style.transitionDelay=(0.25+i*0.04)+'s'});
+function open(){p.classList.add('open');p.setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}
+function close(){p.classList.remove('open');p.setAttribute('aria-hidden','true');document.body.style.overflow=''}
+b.addEventListener('click',open);c.addEventListener('click',close);
+p.querySelectorAll('a').forEach(function(a){a.addEventListener('click',close)});})();
 </script>
 </body>
 </html>
