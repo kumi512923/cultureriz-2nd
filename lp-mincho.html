@@ -408,6 +408,26 @@
   .mcard .en{font-size:15px;color:var(--ink)}
   .mcard .ja{font-size:11.5px;letter-spacing:.06em;color:var(--ink);opacity:.8}
   .mapply{display:block;margin-top:22px;padding:16px 0;text-align:center;border-radius:40px;background:#B46B79;color:#F4F7F8;font-size:14px;letter-spacing:.24em}
+
+  /* ===== 日程：はみ出さないよう折り返す ===== */
+  .spec .sched{display:block !important}
+  .spec .sched dt{margin-bottom:10px}
+  .spec .sched dd{width:100%}
+  .days li{flex-wrap:nowrap}
+  .days span{flex:1 1 0 !important;font-size:14px !important;letter-spacing:.02em !important}
+  /* ===== 続きを見る ===== */
+  .fold{position:relative;max-height:var(--h);overflow:hidden;transition:max-height .7s ease}
+  .fold::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(to bottom,rgba(201,216,222,0),var(--fold-bg,#C9D8DE));pointer-events:none;transition:opacity .4s}
+  .new .fold{--fold-bg:#F4F7F8}
+  .fold.open::after{opacity:0}
+  .more{display:flex;align-items:center;gap:10px;margin:14px auto 0;padding:10px 22px;border:1px solid var(--ink);border-radius:30px;background:transparent;color:var(--ink);font-family:var(--sans);font-size:13px;letter-spacing:.16em;cursor:pointer}
+  .more i{font-style:normal;transition:transform .4s}
+  .more.open i{transform:rotate(45deg)}
+  /* ===== SWIPE ===== */
+  .swipe{display:flex;align-items:center;gap:10px;margin:104px 0 12px;font-family:var(--serif-en);font-style:italic;font-size:14px;letter-spacing:.14em;color:var(--ink)}
+  .swipe::after{content:"";width:46px;height:1px;background:var(--ink);animation:swipe 1.8s ease-in-out infinite}
+  @keyframes swipe{0%,100%{transform:translateX(0)}50%{transform:translateX(10px)}}
+  .swipe + .gallery{margin-top:0 !important}
 </style>
 </head>
 <body>
@@ -479,7 +499,7 @@
         <div><dt>開講</dt><dd><span class="num">2027.2.4</span><small>立春スタート</small></dd></div>
         <div><dt>期間</dt><dd><span class="num">4</span> ヶ月<small>全12回（受講期間は2027年6月4日まで）</small></dd></div>
         <div><dt>時間</dt><dd>平日 12:00〜14:00 予定<small>毎月3回のうち、月末の回だけは<br>ご希望があれば20:00〜に変更することがあります</small></dd></div>
-        <div><dt>日程</dt><dd><ul class="days">
+        <div class="sched"><dt>日程</dt><dd><ul class="days">
           <li><b>2月</b><span>4日（木）</span><span>16日（火）</span><span>25日（木）</span></li>
           <li><b>3月</b><span>8日（月）</span><span>17日（水）</span><span>26日（金）</span></li>
           <li><b>4月</b><span>6日（火）</span><span>15日（木）</span><span>23日（金）</span></li>
@@ -519,6 +539,7 @@
     </section>
 
 
+    <p class="swipe rise">Swipe</p>
     <div class="gallery rise">
       <img src="img/pA.jpg" alt="" loading="lazy"><img src="img/pG3.jpg" alt="" loading="lazy"><img src="img/p03.jpg" alt="" loading="lazy"><img src="img/p05.jpg" alt="" loading="lazy"><img src="img/p06.jpg" alt="" loading="lazy"><img src="img/p04.jpg" alt="" loading="lazy"><img src="img/pG4.jpg" alt="" loading="lazy">
     </div>
@@ -542,7 +563,7 @@
             <li>世界観は、<br>どうやってつくっていくのか。</li>
           </ul>
           <p>「なんとなくセンス」で<br>くくられていたことを、<br>きちんと言語化して、<br>わかりやすくお伝えします。</p>
-          <div class="examples">
+          <div class="fold" style="--h:150px"><div class="examples">
             <p class="ex-label"><span>Works</span>作例</p>
             <p>これまでCanvaとAIの両方で、<br>こんなページを作ってきました。<br>作例として、のぞいてみてください。</p>
         <ul class="works">
@@ -554,10 +575,11 @@
           <li><a href="#top"><span class="w-name">このページ</span><span class="w-tag ai">AI</span></a></li>
         </ul>
             <p class="ex-foot">2期では、どちらの作り方もお伝えします。</p>
-          </div>
+          </div></div><button class="more" type="button"><span>続きを見る</span><i>＋</i></button>
         </article>
         <article class="ai-card">
           <h3>事務はAIに任せて、表現に集中する。</h3>
+          <div class="fold" style="--h:170px">
           <p>わたしは今、表現以外の事務の多くを、AIと一緒にやっています。</p>
           <ul class="lp-q">
             <li>毎朝の予定のお知らせ。</li>
@@ -568,6 +590,7 @@
           <p>「AIを勉強しなきゃ」と構えなくて大丈夫。</p>
           <p>2期では、「わたしはこんなことをAIにお願いしてるよ」をみんなでシェアし合います。</p>
           <p>誰かが始めたことを「それ、わたしもやってみよう」と取り入れていく。そうやって、場にいるみんなのお仕事が、少しずつ軽くなっていく。その分、自分の感性を表現する時間が増えていきます。</p>
+        </div><button class="more" type="button"><span>続きを見る</span><i>＋</i></button>
         </article>
       </div>
     </section>
@@ -669,7 +692,7 @@
         <li><span class="d">1月〜</span><div>bandグループに先行参加</div></li>
         <li><span class="d">1/14<small>木</small></span><div>先行者特別グルコン①<small>12:00〜</small></div></li>
         <li><span class="d">1/29<small>金</small></span><div>先行者特別グルコン②<small>20:00〜</small></div></li>
-        <li class="on"><span class="d">2/4<small>水</small></span><div>立春、本スタート<small>質問対応もこの日から</small></div></li>
+        <li class="on"><span class="d">2/4<small>木</small></span><div>立春、本スタート<small>質問対応もこの日から</small></div></li>
       </ol>
       <p class="note-s">※お申し込みのタイミングによっては、<br>先行グルコンに間に合わない<br>場合があります</p>
       </div>
@@ -681,7 +704,7 @@
     <section class="foryou" id="foryou">
       <div class="head rise"><span class="no">09</span><h2>For you<small>こんな方に</small></h2></div>
       <p class="intro rise">Culturerizは<br>アーティストだけの場所ではありません。<br>自分の感性、言葉、世界観、サービス、商品<br>それらを仕事にしていきたい人の<br>4ヶ月グループプログラムです。</p>
-      <ul class="wishes rise">
+      <div class="fold" style="--h:330px"><ul class="wishes rise">
         <li>自分にとって気持ち悪い表現の発信をしたくない</li>
         <li>やっぱりこれが好き！で堂々とビジネスしたい</li>
         <li>好きなことをちゃんとお金に変えたい</li>
@@ -695,7 +718,7 @@
         <li>さとくみの世界観が好き</li>
         <li>さとくみみたいな表現でビジネスしたい</li>
         <li>安心の中でビジネスしたい</li>
-      </ul>
+      </ul></div><button class="more" type="button"><span>続きを見る</span><i>＋</i></button>
       <p class="rise" style="margin-top:32px">そんな人に、来てほしいと思っています。</p>
       <div class="cutout"><img src="img/cut10.png" alt="" loading="lazy"></div>
     </section>
@@ -766,6 +789,9 @@ function open(){p.classList.add('open');p.setAttribute('aria-hidden','false');do
 function close(){p.classList.remove('open');p.setAttribute('aria-hidden','true');document.body.style.overflow=''}
 b.addEventListener('click',open);c.addEventListener('click',close);
 p.querySelectorAll('a').forEach(function(a){a.addEventListener('click',close)});})();
+</script>
+<script>
+document.querySelectorAll('.more').forEach(function(b){var f=b.previousElementSibling;b.addEventListener('click',function(){var o=f.classList.toggle('open');b.classList.toggle('open',o);f.style.maxHeight=o?f.scrollHeight+'px':'';b.querySelector('span').textContent=o?'閉じる':'続きを見る';});});
 </script>
 </body>
 </html>

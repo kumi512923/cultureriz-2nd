@@ -358,6 +358,13 @@
   .days b{font-weight:700;font-size:12.5px;width:2.4em;flex:none;letter-spacing:.04em}
   .days span{font-family:inherit;font-size:14px;flex:1;white-space:nowrap;letter-spacing:.04em}
   .days span small{display:inline !important;font-family:var(--sans);font-size:11px !important;margin-left:3px;margin-top:0 !important}
+
+  /* ===== 日程：はみ出さないよう折り返す ===== */
+  .spec .sched{display:block !important}
+  .spec .sched dt{margin-bottom:10px}
+  .spec .sched dd{width:100%}
+  .days li{flex-wrap:nowrap}
+  .days span{flex:1 1 0 !important;font-size:14px !important;letter-spacing:.02em !important}
 </style>
 </head>
 <body>
@@ -416,7 +423,7 @@
         <div><dt>開講</dt><dd><span class="num">2027.2.4</span><small>立春スタート</small></dd></div>
         <div><dt>期間</dt><dd><span class="num">4</span> ヶ月<small>全12回（受講期間は2027年6月4日まで）</small></dd></div>
         <div><dt>時間</dt><dd>平日 12:00〜14:00 予定<small>毎月3回のうち、月末の回だけは<br>ご希望があれば20:00〜に変更することがあります</small></dd></div>
-        <div><dt>日程</dt><dd><ul class="days">
+        <div class="sched"><dt>日程</dt><dd><ul class="days">
           <li><b>2月</b><span>4日（木）</span><span>16日（火）</span><span>25日（木）</span></li>
           <li><b>3月</b><span>8日（月）</span><span>17日（水）</span><span>26日（金）</span></li>
           <li><b>4月</b><span>6日（火）</span><span>15日（木）</span><span>23日（金）</span></li>
@@ -596,7 +603,7 @@
         <li><span class="d">1月〜</span><div>bandグループに先行参加</div></li>
         <li><span class="d">1/14<small>木</small></span><div>先行者特別グルコン①<small>12:00〜</small></div></li>
         <li><span class="d">1/29<small>金</small></span><div>先行者特別グルコン②<small>20:00〜</small></div></li>
-        <li class="on"><span class="d">2/4<small>水</small></span><div>立春、本スタート<small>質問対応もこの日から</small></div></li>
+        <li class="on"><span class="d">2/4<small>木</small></span><div>立春、本スタート<small>質問対応もこの日から</small></div></li>
       </ol>
       <p class="note-s">※お申し込みのタイミングによっては、<br>先行グルコンに間に合わない<br>場合があります</p>
       </div>
