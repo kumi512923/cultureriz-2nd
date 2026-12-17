@@ -370,6 +370,17 @@
   .gallery{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:96px -32px 0;padding:0 32px;scrollbar-width:none}
   .gallery::-webkit-scrollbar{display:none}
   .gallery img{flex:0 0 168px;width:168px;height:236px;object-fit:cover;scroll-snap-align:start;display:block}
+
+  /* ===== 文字のルール：太さ2段階・大きさ3段階 ===== */
+  body{font-weight:500}
+  .st-1,.about .catch,.lead{font-size:19px !important;font-weight:700 !important;line-height:2 !important}
+  .new h3{font-size:17px !important;font-weight:700 !important}
+  .st-2,.about p:not(.catch):not(.culturerize),.new p,.lp-q li,.also li,.spec dd,.price .desc,.pay,.foryou li,.foryou p,.pre-box p{font-size:15px !important;font-weight:500 !important}
+  .note-s,.st-3,.spec small,.r-sub,.ex-foot,.sub-note{font-size:12.5px !important;font-weight:500 !important}
+  /* ===== 切り抜き：ヒュッと出る ===== */
+  .cutout{position:relative;margin:40px -32px 0 auto;width:62%;height:auto;overflow:visible;-webkit-mask-image:linear-gradient(to bottom,#000 78%,transparent);mask-image:linear-gradient(to bottom,#000 78%,transparent)}
+  .cutout img{display:block;width:100%;height:auto;opacity:0;transform:translateX(70px) rotate(2deg);transition:opacity .9s ease,transform 1.1s cubic-bezier(.2,.9,.25,1.15)}
+  .cutout.in img{opacity:1;transform:none}
 </style>
 </head>
 <body>
@@ -644,6 +655,7 @@
         <li>安心の中でビジネスしたい</li>
       </ul>
       <p class="rise" style="margin-top:32px">そんな人に、来てほしいと思っています。</p>
+      <div class="cutout"><img src="img/cut10.png" alt="" loading="lazy"></div>
     </section>
 
   </div>
@@ -700,6 +712,10 @@
     }
     window.addEventListener('scroll',check,{passive:true});check();
   })();
+</script>
+<script>
+(function(){var c=document.querySelectorAll('.cutout');if(!('IntersectionObserver' in window)){c.forEach(function(e){e.classList.add('in')});return;}
+var o=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('in',e.isIntersecting)})},{threshold:.25});c.forEach(function(e){o.observe(e)});})();
 </script>
 </body>
 </html>
