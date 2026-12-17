@@ -393,9 +393,10 @@
   /* ===== メニュー（右上→ふわっと全体に） ===== */
   .nav{display:none !important}
   .hero-top{padding-right:58px}
-  .mbtn{position:fixed;top:12px;right:12px;z-index:60;width:58px;height:58px;border-radius:50%;border:1px solid var(--line);background:rgba(244,247,248,.92);color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-  .mbtn span{display:block;width:20px;height:1.5px;background:var(--ink)}
-  .mbtn b{font-family:var(--serif-en);font-weight:600;font-size:9.5px;letter-spacing:.16em;margin-top:2px}
+  .mbtn{position:fixed;top:12px;right:14px;z-index:60;width:56px;height:70px;border-radius:28px 28px 5px 5px;border:1px solid rgba(74,51,38,.3);background:rgba(244,247,248,.94);color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;cursor:pointer;box-shadow:0 8px 18px -12px rgba(74,51,38,.55)}
+  .mbtn span{display:block;width:20px;height:1.3px;background:var(--ink)}
+  .mbtn span+span{width:13px}
+  .mbtn b{font-family:var(--serif-en);font-style:italic;font-weight:500;font-size:13px;letter-spacing:.04em;margin-top:4px}
   .mpanel{position:fixed;inset:0;z-index:70;background:rgba(201,216,222,.97);opacity:0;visibility:hidden;clip-path:circle(0 at calc(100% - 41px) 41px);transition:clip-path .7s cubic-bezier(.6,0,.2,1),opacity .4s ease,visibility 0s linear .7s;overflow-y:auto}
   .mpanel.open{opacity:1;visibility:visible;clip-path:circle(150% at calc(100% - 41px) 41px);transition:clip-path .8s cubic-bezier(.6,0,.2,1),opacity .3s ease}
   .minner{max-width:460px;margin:0 auto;padding:26px 24px 48px}
@@ -420,9 +421,10 @@
   .fold::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(to bottom,rgba(201,216,222,0),var(--fold-bg,#C9D8DE));pointer-events:none;transition:opacity .4s}
   .new .fold{--fold-bg:#F4F7F8}
   .fold.open::after{opacity:0}
-  .more{display:flex;align-items:center;gap:10px;margin:14px auto 0;padding:10px 22px;border:1px solid var(--ink);border-radius:30px;background:transparent;color:var(--ink);font-family:var(--sans);font-size:13px;letter-spacing:.16em;cursor:pointer}
-  .more i{font-style:normal;transition:transform .4s}
-  .more.open i{transform:rotate(45deg)}
+  .more{display:flex;flex-direction:column;align-items:center;gap:8px;margin:18px auto 0;padding:6px 10px;border:none;background:transparent;color:var(--ink);font-family:var(--sans);font-size:12.5px;letter-spacing:.28em;cursor:pointer}
+  .more i{display:block;width:1px;height:26px;background:var(--ink);font-size:0;transform-origin:top;animation:moreline 2.2s ease-in-out infinite}
+  .more.open i{animation:none;height:10px}
+  @keyframes moreline{0%{transform:scaleY(0);opacity:1}60%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
   /* ===== SWIPE ===== */
   .swipe{display:flex;align-items:center;gap:10px;margin:104px 0 12px;font-family:var(--serif-en);font-style:italic;font-size:14px;letter-spacing:.14em;color:var(--ink)}
   .swipe::after{content:"";width:46px;height:1px;background:var(--ink);animation:swipe 1.8s ease-in-out infinite}
@@ -445,7 +447,7 @@
 </nav>
 
 
-<button class="mbtn" id="mbtn" aria-label="メニュー"><span></span><span></span><b>MENU</b></button>
+<button class="mbtn" id="mbtn" aria-label="メニュー"><span></span><span></span><b>Menu</b></button>
 <div class="mpanel" id="mpanel" aria-hidden="true">
   <div class="minner">
     <div class="mhead"><span class="en">Contents</span><button class="mclose" id="mclose" aria-label="閉じる">×</button></div>
@@ -575,7 +577,7 @@
           <li><a href="#top"><span class="w-name">このページ</span><span class="w-tag ai">AI</span></a></li>
         </ul>
             <p class="ex-foot">2期では、どちらの作り方もお伝えします。</p>
-          </div></div><button class="more" type="button"><span>続きを見る</span><i>＋</i></button>
+          </div></div><button class="more" type="button"><span>続きを見る</span><i></i></button>
         </article>
         <article class="ai-card">
           <h3>事務はAIに任せて、表現に集中する。</h3>
@@ -590,7 +592,7 @@
           <p>「AIを勉強しなきゃ」と構えなくて大丈夫。</p>
           <p>2期では、「わたしはこんなことをAIにお願いしてるよ」をみんなでシェアし合います。</p>
           <p>誰かが始めたことを「それ、わたしもやってみよう」と取り入れていく。そうやって、場にいるみんなのお仕事が、少しずつ軽くなっていく。その分、自分の感性を表現する時間が増えていきます。</p>
-        </div><button class="more" type="button"><span>続きを見る</span><i>＋</i></button>
+        </div><button class="more" type="button"><span>続きを見る</span><i></i></button>
         </article>
       </div>
     </section>
@@ -718,7 +720,7 @@
         <li>さとくみの世界観が好き</li>
         <li>さとくみみたいな表現でビジネスしたい</li>
         <li>安心の中でビジネスしたい</li>
-      </ul></div><button class="more" type="button"><span>続きを見る</span><i>＋</i></button>
+      </ul></div><button class="more" type="button"><span>続きを見る</span><i></i></button>
       <p class="rise" style="margin-top:32px">そんな人に、来てほしいと思っています。</p>
     </section>
 
