@@ -359,6 +359,14 @@
   .lead,.st-1,.about .catch,.head h2 small{font-family:var(--serif-ja)}
   .pink,.st-2 .pink,.about .pink,.spec .pink{color:#A85A6A !important}
   .new{box-shadow:0 18px 34px -24px rgba(74,51,38,.3) !important}
+
+  /* ===== 写真 ===== */
+  .fig{margin:104px -32px 0;aspect-ratio:4/5;overflow:hidden}
+  .fig img{width:100%;height:100%;object-fit:cover;display:block}
+  .fig-out{margin:104px 0 0}
+  .gallery{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:104px -32px 0;padding:0 32px;scrollbar-width:none}
+  .gallery::-webkit-scrollbar{display:none}
+  .gallery img{flex:0 0 68%;aspect-ratio:2/3;object-fit:cover;scroll-snap-align:center;display:block}
 </style>
 </head>
 <body>
@@ -400,6 +408,8 @@
       <p class="st-3 rise">コーチ、コンサル、占い、セラピスト、<br>講師、クリエイター、アーティスト。<br>自分の顔と名前で、届けている人へ。</p>
     </section>
 
+
+    <figure class="fig rise"><img src="img/p16.jpg" alt="" loading="lazy" style="object-position:center 35%"></figure>
     <!-- ===== 01 ABOUT ===== -->
     <section class="about" id="about">
       <div class="head rise"><span class="no">01</span><h2>About<small>Culturerizとは</small></h2></div>
@@ -410,6 +420,8 @@
       <p class="rise culturerize">それが、<br><span>Cultureriz</span>するということです。</p>
     </section>
 
+
+    <figure class="fig rise"><img src="img/p10.jpg" alt="" loading="lazy" style="object-position:center 30%"></figure>
     <!-- ===== 02 OUTLINE ===== -->
     <section>
       <div class="head rise" id="outline"><span class="no">02</span><h2>Outline<small>開催概要</small></h2></div>
@@ -422,6 +434,8 @@
       </dl>
     </section>
 
+
+    <figure class="fig rise"><img src="img/p02.jpg" alt="" loading="lazy" style="object-position:center 45%"></figure>
     <!-- ===== 03 PROGRAM ===== -->
     <section>
       <div class="head rise" id="program"><span class="no">03</span><h2>Program<small>どんな内容？</small></h2></div>
@@ -447,6 +461,12 @@
       <p class="note-s rise">※来てくれる方に合わせて、内容が変わることがあります</p>
     </section>
 
+
+    <div class="gallery rise">
+      <img src="img/p03.jpg" alt="" loading="lazy"><img src="img/p05.jpg" alt="" loading="lazy"><img src="img/p06.jpg" alt="" loading="lazy"><img src="img/p04.jpg" alt="" loading="lazy">
+    </div>
+
+    <figure class="fig rise"><img src="img/p11.jpg" alt="" loading="lazy" style="object-position:center 30%"></figure>
     <!-- ===== 04 NEW ===== -->
     <section>
       <div class="head rise"><span class="no">04</span><h2>What's new<small>2期で新しくなること</small></h2></div>
@@ -496,6 +516,8 @@
       </div>
     </section>
 
+
+    <figure class="fig rise"><img src="img/p15.jpg" alt="" loading="lazy" style="object-position:center 40%"></figure>
     <!-- ===== 05 PRICE ===== -->
     <section>
       <div class="head rise" id="price"><span class="no">05</span><h2>Price<small>価格</small></h2></div>
@@ -621,6 +643,8 @@
 
   </div>
 
+
+    <figure class="fig fig-out rise"><img src="img/p08.jpg" alt="" loading="lazy" style="object-position:center 40%"></figure>
   <!-- ===== CLOSING ===== -->
   <div class="closing" id="apply">
     <span class="en rise">See you<br>in Cultureriz.</span>
